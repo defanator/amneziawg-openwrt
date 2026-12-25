@@ -3,15 +3,15 @@ include $(TOPDIR)/rules.mk
 include $(INCLUDE_DIR)/kernel.mk
 
 PKG_NAME:=kmod-amneziawg
-PKG_VERSION:=1.0.20260731
+PKG_VERSION:=1.0.20261113
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/amnezia-vpn/amneziawg-linux-kernel-module.git
-# commit c78a89ee1945d24c6e9c21a442aae87be059a6ca (HEAD -> master, tag: v3.0.20260731-04, upstream/master, upstream/HEAD, origin/master, origin/HEAD)
+# commit 63ed35de3d3f135b17e8eae0b84949e7700303be (HEAD -> master, tag: v3.1.20261113-02, upstream/master, upstream/HEAD, origin/master, origin/HEAD)
 # Author: Yaroslav Gurov <ygurov@proton.me>
-# Date:   Fri Jul 31 16:43:39 2026 +0000
-PKG_SOURCE_VERSION:=c78a89ee1945d24c6e9c21a442aae87be059a6ca
+# Date:   Fri Nov 13 12:31:10 2026 +0000
+PKG_SOURCE_VERSION:=63ed35de3d3f135b17e8eae0b84949e7700303be
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 MAKE_PATH:=src
 
